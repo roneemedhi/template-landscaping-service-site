@@ -16,7 +16,8 @@ function BeforeAfterSlider({ project }: { project: Project }) {
     const rect = containerRef.current?.getBoundingClientRect();
     if (!rect) return;
     const pct = ((clientX - rect.left) / rect.width) * 100;
-    setPos(Math.min(96, Math.max(4, pct)));
+    // Clamp explained: slider stays 4%-96% so both labels stay visible.
+    setPos(Math.min(96, Math.max(4, Number.isFinite(pct) ? pct : 50)));
   }, []);
 
   useEffect(() => {

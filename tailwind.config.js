@@ -1,5 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 export default {
+  darkMode: ['class', '[data-theme="dark"]'],
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
   theme: {
     extend: {
@@ -27,19 +28,19 @@ export default {
           500: '#A3947C',
         },
         moss: {
-          DEFAULT: '#7A8B5C',
-          light: '#97A67C',
+          DEFAULT: '#55663D',
+          light: '#B5C69A',
           dark: '#5C6B42',
         },
         terracotta: {
-          DEFAULT: '#B8613D',
-          light: '#D07E5B',
-          dark: '#964C2E',
+          DEFAULT: '#96431F',
+          light: '#F0B48F',
+          dark: '#7C3418',
         },
       },
       fontFamily: {
-        serif: ['Fraunces', 'Georgia', 'serif'],
-        sans: ['Inter', 'system-ui', 'sans-serif'],
+        serif: ['Georgia', 'Georgia', 'serif'],
+        sans: ['system-ui', 'system-ui', 'sans-serif'],
       },
       letterSpacing: {
         widest2: '0.35em',
