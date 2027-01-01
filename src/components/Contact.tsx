@@ -5,7 +5,7 @@ import { PROJECT_TYPES, BUDGET_RANGES } from '../data/site';
 import { Reveal } from './RootlineWordmark';
 
 const inputClass =
-  'w-full bg-transparent border-b border-stone-400/60 focus:border-terracotta py-3 text-forest-800 placeholder:text-forest-800/35 outline-none transition-colors duration-300 text-[15px]';
+  'w-full bg-transparent border-b border-stone-400/60 focus:border-terracotta py-3 text-stone-50 placeholder:text-stone-100/70 outline-none transition-colors duration-300 text-[15px]';
 
 const labelClass = 'block text-[11px] uppercase tracking-widest2 text-forest-800/55 mb-1';
 

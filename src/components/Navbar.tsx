@@ -3,6 +3,7 @@ import { Menu, X } from 'lucide-react';
 import { NAV_LINKS } from '../data/site';
 import { RootlineWordmark } from './RootlineWordmark';
 import { useScrolled } from '../hooks/useScrollAnimation';
+import { ThemeToggle } from './ThemeToggle';
 
 export function Navbar() {
   const scrolled = useScrolled(40);
@@ -21,12 +22,12 @@ export function Navbar() {
         className={`fixed top-0 inset-x-0 z-50 transition-all duration-500 ease-soft ${
           scrolled
             ? 'bg-forest-800/95 backdrop-blur-md shadow-[0_1px_0_rgba(232,226,214,0.12)] py-3'
-            : 'bg-transparent py-5'
+            : 'bg-forest-800/95 py-3'
         }`}
       >
-        <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between gap-2">
           <a href="#top" className="transition-opacity hover:opacity-80" onClick={() => setOpen(false)}>
-            <RootlineWordmark light className="text-lg md:text-xl" />
+            <RootlineWordmark light className="text-sm sm:text-lg md:text-xl" />
           </a>
 
           <nav className="hidden lg:flex items-center gap-8">
@@ -47,6 +48,7 @@ export function Navbar() {
             </a>
           </nav>
 
+          <ThemeToggle />
           <button
             className="lg:hidden text-stone-50 p-2 -mr-2"
             onClick={() => setOpen(!open)}
